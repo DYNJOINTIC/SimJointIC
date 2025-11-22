@@ -14,7 +14,7 @@ AUC_ic3<-function(s,th_v,data3.id,survp,survt) {
   survp0=rep(0,nn)
 
   for(i in 1:nn) {
-    if(s<survt[1]) surv0[i]=1
+    if(s<survt[1]) survp0[i]=1
     for(j in 2:nr) {
       if(survt[1]<s&s<=survt[j]) {survp0[i]=survp[i,j]; break}
     }
